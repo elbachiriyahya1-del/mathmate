@@ -1,0 +1,5 @@
+{
+  "name": "MathMate",
+  "description": "A specialized AI Math Tutor that uses teacher-uploaded notes to provide step-by-step guidance and practice problems.",
+  "requestFramePermissions": []
+}
